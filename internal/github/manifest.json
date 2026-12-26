@@ -1,0 +1,28 @@
+{
+  "implementation_id": "github",
+  "version": "0.1.0",
+  "contracts": [{"domain": "ci", "range": ">=1.0 <2.0"}, {"domain": "scm", "range": ">=1.0 <2.0"}],
+  "capabilities": [
+    {
+      "id": "ci.pipeline-runs.create",
+      "identity_modes": ["USER_OAUTH", "SERVICE"],
+      "required_provider_permissions": ["actions:write", "contents:read"],
+      "write_guarantee": "CORRELATION_LOOKUP",
+      "revision_guarantee": "VERIFIED",
+      "cancel_supported": true
+    },
+    {
+      "id": "ci.pipeline-runs.cancel",
+      "identity_modes": ["USER_OAUTH", "SERVICE"],
+      "required_provider_permissions": ["actions:write"],
+      "write_guarantee": "CONVERGENT"
+    },
+    {
+      "id": "scm.commits.read-detail",
+      "identity_modes": ["USER_OAUTH", "SERVICE"],
+      "required_provider_permissions": ["contents:read"]
+    }
+  ],
+  "discovery_modes": ["SWEEP"],
+  "native_scope_kind": "GITHUB_ORGANIZATION"
+}
