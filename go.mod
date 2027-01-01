@@ -8,7 +8,7 @@ require (
 	github.com/coolguy1771/signalbox v0.0.0
 	github.com/coolguy1771/signalbox-sdk v0.0.0
 	github.com/stretchr/testify v1.12.1
-	go.yaml.in/yaml/v3 v3.0.6
+	go.yaml.in/yaml/v4 v4.0.0
 )
 
 require (
